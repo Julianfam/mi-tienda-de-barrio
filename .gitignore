@@ -1,0 +1,33 @@
+# dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+build/
+.vercel/
+
+# secrets and local env
+.env
+.env.*
+*.local
+
+# media, archives, and backups (do not commit)
+videos/
+capturas/
+*.mp4
+*.webm
+*.mov
+*.zip
+*.tar.gz
+*respaldo*
+entrega*/
+paquetes/
+models_unused/
+vercel_local/
+dist_v*/
+mobile-verify*.png
+
+# tooling / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
